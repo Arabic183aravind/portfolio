@@ -53,5 +53,5 @@ Graduated: December 2025
 Graduated: May 2022
 
 ## Contact
-LinkedIn: (Add Later)
-GitHub: https://github.com/YOUR_USERNAME
+LinkedIn: www.linkedin.com/in/aravind007
+GitHub: www.github.com/Arabic183aravind/portfolio
